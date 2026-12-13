@@ -1,0 +1,6 @@
+order_id,customer,amount,paid,ordered_on,city
+1001,"Li, Wei",129.50,true,2026-12-01,Nanjing
+1002,Zhang Min,59.00,true,2026-12-02,Suzhou
+1003,Wang Fang,,false,2026-12-03,Nanjing
+1004,Chen Jie,210.75,true,2026-12-05,Wuxi
+1005,Liu Yang,59.00,false,2026-12-06,Suzhou
