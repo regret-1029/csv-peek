@@ -1,0 +1,1 @@
+{"bin":{"csv-peek":"./cli.js"},"description":"Profile a CSV file in one glance: column types, nulls, distinct counts, numeric stats. Zero dependencies.","engines":{"node":">=18"},"keywords":["csv","profiling","cli","data-quality","zero-dependency"],"license":"MIT","name":"csv-peek","scripts":{"test":"node --test"},"type":"module","version":"1.0.0"}
